@@ -226,8 +226,6 @@ jobs:
       - in_parallel:
           fail_fast: true
           steps:
-            - get: periodic-check
-              trigger: true
             - get: oci-build-task
             - get: bash
             - get: ci
